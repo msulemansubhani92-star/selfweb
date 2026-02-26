@@ -1,0 +1,24 @@
+HTTrack3.49-2+htsswf+htsjava launched on Thu, 26 Feb 2026 11:18:30 at https://www.madebydesignesia.com/themes/jess/index-slide.html +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://www.madebydesignesia.com/themes/jess/index-slide.html -O1 "C:\My Web Sites\portfolio" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+11:19:11	Warning: 	Retry after error -4 (No data (connection closed)) at link https://www.madebydesignesia.com/themes/jess/revolution/js/jquery.themepunch.revolution.min.js?rev=5.0 (from https://www.madebydesignesia.com/themes/jess/index-slide.html)
+11:19:11	Error: 	"Not Found" (404) at link https://www.madebydesignesia.com/themes/jess/css/owl.video.play.png (from https://www.madebydesignesia.com/themes/jess/css/owl.carousel.css)
+11:19:15	Error: 	"Not Found" (404) at link https://www.madebydesignesia.com/themes/jess/images/ui/arrow-down-form.png (from https://www.madebydesignesia.com/themes/jess/css/style.css)
+11:19:15	Error: 	"Not Found" (404) at link https://www.madebydesignesia.com/themes/jess/images/ui/arrow-down-form-hover.png (from https://www.madebydesignesia.com/themes/jess/css/style.css)
+11:19:15	Error: 	"Not Found" (404) at link https://www.madebydesignesia.com/themes/jess/images_02/dotted.png (from https://www.madebydesignesia.com/themes/jess/css/style.css)
+11:19:15	Error: 	"Not Found" (404) at link https://www.madebydesignesia.com/themes/jess/images_02/icon-slide-plus.png (from https://www.madebydesignesia.com/themes/jess/css/style.css)
+11:19:15	Error: 	"Not Found" (404) at link https://www.madebydesignesia.com/themes/jess/images_02/icon-slide-min.png (from https://www.madebydesignesia.com/themes/jess/css/style.css)
+11:19:15	Error: 	"Not Found" (404) at link https://www.madebydesignesia.com/themes/jess/images_02/close.png (from https://www.madebydesignesia.com/themes/jess/css/style.css)
+11:19:15	Error: 	"Not Found" (404) at link https://www.madebydesignesia.com/themes/jess/images_02/close-2.png (from https://www.madebydesignesia.com/themes/jess/css/style.css)
+11:19:15	Error: 	"Not Found" (404) at link https://www.madebydesignesia.com/themes/jess/images_02/icon-url.png (from https://www.madebydesignesia.com/themes/jess/css/style.css)
+11:19:15	Error: 	"Not Found" (404) at link https://www.madebydesignesia.com/themes/jess/images_02/icon-zoom.png (from https://www.madebydesignesia.com/themes/jess/css/style.css)
+11:19:15	Error: 	"Not Found" (404) at link https://www.madebydesignesia.com/themes/jess/images_02/list-arrow.png (from https://www.madebydesignesia.com/themes/jess/css/style.css)
+11:19:15	Error: 	"Not Found" (404) at link https://www.madebydesignesia.com/themes/jess/images_02/page-loader.gif (from https://www.madebydesignesia.com/themes/jess/css/style.css)
+
+HTTrack Website Copier/3.49-2 mirror complete in 45 seconds : 134 links scanned, 120 files written (9463987 bytes overall) [7594713 bytes received at 168771 bytes/sec], 2566395 bytes transferred using HTTP compression in 57 files, ratio 23%, 16.7 requests per connection
+(12 errors, 1 warnings, 0 messages)
